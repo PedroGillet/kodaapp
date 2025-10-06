@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410421510811",
+    "project_id": "koda-zlatkoflash",
+    "storage_bucket": "koda-zlatkoflash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410421510811:android:7504d6b3a8428e2c8e7c3e",
+        "android_client_info": {
+          "package_name": "com.koda.kodaapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn0F9dNqONkoGJKCN9RxlhCQye9Sq2ij4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

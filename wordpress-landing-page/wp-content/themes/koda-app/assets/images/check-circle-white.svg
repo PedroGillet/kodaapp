@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-2.60909" y="-2.60909" width="29.2182" height="29.2182"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(1.3px);clip-path:url(#bgblur_0_806_2049_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="2.60909">
+<rect width="24" height="24" rx="12" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.7481 7.022L9.58811 13.932L7.68812 11.902C7.33811 11.572 6.78811 11.552 6.38811 11.832C5.99811 12.122 5.88811 12.632 6.12811 13.042L8.37811 16.702C8.59811 17.042 8.97811 17.252 9.40811 17.252C9.81811 17.252 10.2081 17.042 10.4281 16.702C10.7881 16.232 17.6581 8.042 17.6581 8.042C18.5581 7.122 17.4681 6.312 16.7481 7.012V7.022Z" fill="#0F0F0F"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_806_2049_clip_path" transform="translate(2.60909 2.60909)"><rect width="24" height="24" rx="12"/>
+</clipPath></defs>
+</svg>

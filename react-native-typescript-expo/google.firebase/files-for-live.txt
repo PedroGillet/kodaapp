@@ -1,0 +1,6 @@
+Those files are when you build the application for the stores :)
+
+for pedro, for live, we need to set the files from the folder pedro-account(download them from firebase :) actually).
+After there is explanations how to implement them so you will be able to build the applications for ios and android :).
+
+Very very tricky :)

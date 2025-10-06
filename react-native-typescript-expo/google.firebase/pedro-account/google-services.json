@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512529578764",
+    "project_id": "koda-91fd5",
+    "storage_bucket": "koda-91fd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512529578764:android:baeba90cbdc386afd7e729",
+        "android_client_info": {
+          "package_name": "com.koda.documents"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3ujSb4muelXA8r0JXvi6pBKg1CJn_bZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

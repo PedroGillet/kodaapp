@@ -1,0 +1,21 @@
+Recommended Folder Structure
+/src: This is the root folder for all your source code.
+
+
+all next folders go inside /src folder
+
+/config: Contains configuration files for your application (e.g., database connection settings, API keys, environment variables).
+
+/controllers: Houses the request handlers. A controller's job is to receive a request, call a service, and send back a response.
+
+/middleware: Includes all custom Express middleware functions (e.g., authentication, logging, error handling).
+
+/models: Defines the data schemas and interacts directly with the database.
+
+/routes: Manages API endpoints and directs requests to the appropriate controller.
+
+/services: Contains the business logic of your application. Controllers should call services to perform tasks, keeping the controllers thin and focused on handling the request-response cycle.
+
+app.js (or app.ts): The main application file that sets up Express, connects middleware, and imports the routes.
+
+server.js (or server.ts): The entry file that starts the server and listens for requests.

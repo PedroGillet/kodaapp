@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "koda-rn-application",
+    "slug": "koda-rn-application",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "info": "com.koda.koda-applicatino is Bundle ID from ios created in firebase",
+      "bundleIdentifier": "com.koda.koda-applicatino",
+      "googleServicesFile": "./google.firebase/GoogleService-Info.plist",
+      "buildProperties": {
+        "ios": {
+          "useFrameworks": "static"
+        }
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Your app needs access to your location to show relevant information (e.g., nearby places).",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Your app needs access to your location in the background to provide continuous updates (e.g., for tracking).",
+        "NSLocationAlwaysUsageDescription": "Your app needs access to your location in the background to provide continuous updates (e.g., for tracking)."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "info": "com.koda.kodaapplication is package name from android created in firebase",
+      "package": "com.koda.kodaapplication",
+      "googleServicesFile": "./google.firebase/google-services.json",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+    ]
+  }
+}

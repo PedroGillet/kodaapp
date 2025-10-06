@@ -1,0 +1,7 @@
+document select files
+that files save ase Base64 encoded
+that saves Base64 text after is encrypted 
+to retrive Base64 file string you should use const binaryData = atob(contentBase64) this will retrive the file as it was
+
+so after crypto encrypt the Base64 file it should be crypt encrypted and after should be that contentBase64 decoded with atob() so you will view the file :).
+Very complex but that it is what we can do :)
